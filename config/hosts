@@ -1,0 +1,6 @@
+# Entrées /etc/hosts à copier sur chaque VM du lab SOAR
+# (IP privées du VPC 10.10.0.0/16)
+10.10.6.177  soar-wazuh
+10.10.6.157  soar-hive
+10.10.7.195  soar-orchestrator
+10.10.2.136  soar-ai

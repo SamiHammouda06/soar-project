@@ -1,0 +1,32 @@
+# Secrets et variables d'environnement
+.env
+*.env
+!.env.example
+
+# Clés et certificats
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa*
+
+# Données de lab et volumes Docker
+data/
+volumes/
+logs/
+*.log
+
+# Captures et preuves temporaires (à versionner uniquement après nettoyage)
+evidence/**/tmp/
+evidence/**/*.tmp
+
+# Système
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python / Node (si scripts)
+__pycache__/
+node_modules/
+.venv/
